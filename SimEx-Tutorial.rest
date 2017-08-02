@@ -77,19 +77,23 @@ Using the Calculator
 ''''''''''''''''''''
 
 Propagation of x-ray pulses through the SPB-SFX beamline will be performed by means of the
-:code:`SimEx.Calculators.XFELPhotonPropagator.XFELPhotonPropagator` class, that comes with simex_platform. It interfaces the wavefront propagation code WPG. 
+:code:`SimEx.Calculators.XFELPhotonPropagator.XFELPhotonPropagator` class (see API: `XFELPhotonPropagator`_), that comes with simex_platform. It interfaces the wavefront propagation code WPG. 
 
-The source code performing this propagation can be copied from propagation.py_. It loads a WPG beamline from the beamline collection in folder *./lib/python2.7/prop* of your SimEx installation. The variable :code:`input_files_path` needs to be adjusted before executing the script. It should contain a path pointing at the source files you downloaded in the previous section (see `Preparing the source input`_). It can be either a file or a directory. In the latter case, all valid source files in the directory will be processed. 
+.. _XFELPhotonPropagator: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.XFELPhotonPropagator.XFELPhotonPropagator
+
+The source code performing this propagation can be copied from propagation.py_. It loads a WPG beamline from the beamline collection in folder *./lib/python2.7/prop* of your simex_platform installation. The variable :code:`input_files_path` needs to be adjusted before executing the script. It should contain a path pointing at the source files you downloaded in the previous section (see `Preparing the source input`_). It can be either a file or a directory. In the latter case, all valid source files in the directory will be processed. 
 
 .. _propagation.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/propagation.py 
 
-The :code:`XFELPhotonPropagator` class requires two input parameters, a parameters object of type :code:`WavePropagationParameters` (see API: `WavePropagationParameters`_), and the :code:`input_path`. After construction, the input files are read in using the method :code:`_readH5`, and the calculation is executed by calling the :code:backengin (see API: `backengin`_) method.
+The :code:`XFELPhotonPropagator` class requires two input parameters, a parameters object of type :code:`SimEx.Parameters.WavePropagatorParameters.WavePropagatorParameters` (see API: `WavePropagatorParameters`_), and the :code:`input_path`. After construction, the input files are read in using the method :code:`_readH5` (see API: `readH5`_), and the calculation is executed by calling the :code:backengin (see API: `backengin`_) method.
 
-A third input parameter for the :code:`SimEx.Calculators.XFELPhotonPropagator.XFELPhotonPropagator`  class, :code:`output_path` can be used to specify where the results of the wavefront propagation shall be saved. By default, they are stored in a directory called "prop/" below the current working directory.
+.. _`readH5`: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.XFELPhotonPropagator.XFELPhotonPropagator._readH5
+
+A third input parameter for the :code:`XFELPhotonPropagator`  class, :code:`output_path` can be used to specify where the results of the wavefront propagation shall be saved. By default, they are stored in a directory called "prop/" below the current working directory.
 
 Please notice that the execution of the :code:`backengin` method might take a while. Furthermore, some exceptions might be displayed which do not influence the final output.
 
-.. _WavePropagationParameters: https://eucall-software.github.io/simex_platform/#SimEx.Parameters.WavePropagatorParameters.WavePropagatorParameters
+.. _WavePropagatorParameters: https://eucall-software.github.io/simex_platform/#SimEx.Parameters.WavePropagatorParameters.WavePropagatorParameters
 
 .. _backengin: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.AbstractBaseCalculator.AbstractBaseCalculator.backengine
 
@@ -158,7 +162,7 @@ Using the Calculator
 The simex_platform employs the atomistic simulation codes :code:`XMDYN` and :code:`XATOM` to simulate
 the interaction of the sample with the x-ray pulse. Unfortunately, these codes are not Open Source
 and simex_platform only provides a demo version of the code. The corresponding Calculator is the
-:code:`XMDYNDemoPhotonMatterInteractor` (see API: `XMDYNDemoPhotonMatterInteractor`_).
+:code:`XSimEx.Calculators.XMDYNDemoPhotonMatterInteractor.XMDYNDemoPhotonMatterInteractor` (see API: `XMDYNDemoPhotonMatterInteractor`_).
 
 To simulate the photon-matter interaction the script pmi.py_ can be used. It shows how to use the :code:`XMDYNDemoPhotonMatterInteractor` to produce photon-matter trajectories which will then be used to calculate the diffraction.
 
@@ -166,7 +170,7 @@ To simulate the photon-matter interaction the script pmi.py_ can be used. It sho
 
 .. _XMDYNDemoPhotonMatterInteractor: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.XMDYNDemoPhotonMatterInteractor.XMDYNDemoPhotonMatterInteractor
 
-For the simulation of the interaction the protein *nitrogenase iron protein* from Azotobacter Vinelandii (see 2NIP at  |pdb_link|) is used. YOu can download the pdb file from this link or simex_platform will do it for you if it cannot find the file 2NIP.pdb in the path specified by the \'sample_path\' argument of XMDYNDemoPhotonMatterInteractor()
+For the simulation of the interaction the protein *nitrogenase iron protein* from Azotobacter Vinelandii (see 2NIP at  |pdb_link|) is used. You can download the pdb file from this link or simex_platform will do it for you if it cannot find the file 2NIP.pdb in the path specified by the \'sample_path\' argument of :code:`XMDYNDemoPhotonMatterInteractor.__init__(...)`.
 
 .. |pdb_link| raw:: html
 
@@ -180,8 +184,6 @@ The script `pmi_diagnostics.py`_ plots the average number of bound electrons per
 
     $> pmi_diagnostics.py
 
-Since this is the demo version of the pmi code, the results are pretty boring, since no radiation damage happens, neither ionization nor atomic displacement.
-
 .. _pmi_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
 
 Alternatively, ipython can be used:
@@ -194,11 +196,13 @@ In ipython the following lines can be executed::
 
    >import matplotlib.pyplot as plt
 
-   >run <path to SimEx>/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
+   >run <path to simex_platform>/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
 
    >data=pmi_diagnostics('load',[1],np.arange(1,11))
 
 This will load the file in *./pmi/* and selects 10 snapshots. If there are more input files in the *./pmi* folder you can change :code:`[1]` to :code:`[1,2,3,...,n]`.
+
+Since this is the demo version of the pmi code, the results are pretty boring, since no radiation damage happens, neither ionization nor atomic displacement.
 
 Diffraction
 ```````````
@@ -215,7 +219,7 @@ the amount of scattered radiation into a given detector pixel as a function of t
 signal will then be calculated by integrating over the exposure time or pulse duration, whichever is
 shorter.
 
-We use the SimEx Calculator :code:`SingFELPhotonDiffractor` (see API: `SingFELPhotonDiffractor`_). The script demonstrating it\'s usage can be copied from diffraction.py_.
+We use :code:`SimEx.Calculators.SingFELPhotonDiffractor.SingFELPhotonDiffractor` (see API: `SingFELPhotonDiffractor`_). The script demonstrating it\'s usage can be copied from diffraction.py_.
 
 .. _diffraction.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffraction.py
 
