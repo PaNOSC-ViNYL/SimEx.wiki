@@ -146,7 +146,7 @@ To simulate the photon-matter interaction the script pmi.py_ can be used. It sho
 
 .. _pmi.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/pmi.py
 
-For the simulation of the interaction the protein *nitrogenase iron protein* from Azotobacter Vinelandii (PDB: 2NIP, see: https://www.rcsb.org/pdb/explore/explore.do?structureId=2nip) is used.
+For the simulation of the interaction the protein *nitrogenase iron protein* from Azotobacter Vinelandii (PDB: 2NIP, see: https://www.rcsb.org/pdb/explore/explore.do?structureId=2nip) is used. YOu can download the pdb file from this link or simex_platform will do it for you if it cannot find the file 2NIP.pdb in the path specified by the \'sample_path\' argument of XMDYNDemoPhotonMatterInteractor()
 
 Analysing the results
 '''''''''''''''''''''
