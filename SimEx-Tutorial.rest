@@ -15,8 +15,8 @@ In this tutorial, you will learn how to
 * Simulate the diffraction of x-ray photons from the sample in a number of random orientations as it
   is exposed to the x-ray pulse.
 * Orient the simulated diffraction patterns using the Expand-Maximize-Compress (EMC) orientation
-  algorithm into a 3D mesh.
-* Calculate the 3D electron density using the Difference-Map (DM) phasing algorithm.
+  algorithm into a 3D mesh (in preparation)
+* Calculate the 3D electron density using the Difference-Map (DM) phasing algorithm (in preparation).
 
 Table of Content
 ````````````````
