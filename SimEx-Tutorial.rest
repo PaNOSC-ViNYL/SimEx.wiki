@@ -51,7 +51,7 @@ Preparing the source input
 ``````````````````````````
 
 In this tutorial, we will propagate one x-ray pulses of approximately 3 fs duration and a photon energy of 4.96 keV.
-We begin the simulation with the x-ray pulse at the exit of the undulator section. Pulse data files for a wide range of pulse properties (electron bunch charge (which determines the pulse duration), accelerator energy and photon energy, as well as the active undulator length, i.e. the saturation level of the emitted radiation are provided through the XFEL pulse database https://in.xfel.eu/xpd. To query a pulse file from the database, fill in the form like this:
+We begin the simulation with the x-ray pulse at the exit of the undulator section. Pulse data files for a wide range of pulse properties (electron bunch charge, which determines the pulse duration, accelerator energy and photon energy, as well as the active undulator length, i.e. the saturation level of the emitted radiation) are provided through the XFEL pulse database https://in.xfel.eu/xpd. To query a pulse file from the database, fill in the form like this:
 
 [[https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/xpd.png]]
 
@@ -142,7 +142,7 @@ the interaction of the sample with the x-ray pulse. Unfortunately, these codes a
 and simex_platform only provides a demo version of the code. The corresponding Calculator is the
 :code:`XMDYNDemoPhotonMatterInteractor` (see API reference here: :code:`SimEx.Calculators.XMDYNDemoPhotonMatterInteractor.XMDYNDemoPhotonMatterInteractor`).
 
-To simulate this the script pmi.py_ can be used. It shows how to use the :code:`XMDYNDemoPhotonMatterInteractor` to produce photon-matter trajectories which will then be used to calculate the diffraction.
+To simulate the photon-matter interaction the script pmi.py_ can be used. It shows how to use the :code:`XMDYNDemoPhotonMatterInteractor` to produce photon-matter trajectories which will then be used to calculate the diffraction.
 
 .. _pmi.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/pmi.py
 
@@ -168,13 +168,13 @@ In ipython the following lines can be executed::
 
    >import numpy as np
 
-   >import matplot.pyplot as plt
+   >import matplotlib.pyplot as plt
 
    >run <path to SimEx>/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
 
-   >data=pmi_diagnostics(\'load\',[1],np.arange(1,11))
+   >data=pmi_diagnostics('load',[1],np.arange(1,11))
 
-This will load the file in *./mpi/* and selects 10 snapshots. If there are more input files in the *./mpi* folder you can change :code:`[1]` to :code:`[1,2,3,...,n]`
+This will load the file in *./pmi/* and selects 10 snapshots. If there are more input files in the *./pmi* folder you can change :code:`[1]` to :code:`[1,2,3,...,n]`
 
 Diffraction
 ```````````
@@ -185,8 +185,8 @@ Using the Calculator
 The next step is to calculate the diffraction of photons from the sample as it is exposed to the
 beam, i.e. radiation damage and diffraction or scattering happen simultaneously. In the previous
 section, we have
-precalculated the atomic structure (atom positions as a function of time) and the electronic
-structure as a function of time, and based on this information we can now proceed to calculate
+pre-calculated the atomic structure (atom positions as a function of time) and the electronic
+structure as a function of time. Based on this information we can now proceed to calculate
 the amount of scattered radiation into a given detector pixel as a function of time. The detector
 signal will then be calculated by integrating over the exposure time or pulse duration, whichever is
 shorter.
