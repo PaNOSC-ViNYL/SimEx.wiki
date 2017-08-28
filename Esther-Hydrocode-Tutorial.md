@@ -15,7 +15,7 @@ The Esther hydrocode SIMEX package consists of the following python scripts:
 * Utilities/RadHydroAnalysis.py
 * Utilities/hydro_txt_to_opmd.py
 
-Limitations to target complexity (currently just simple ablator/sample or ablator/sample/window geometries).
+
 
 ## Parameters
 The current version allows the creation of simple target configurations, as described above. The parameters can be set for the first time using the EstherExperimentConstruction.py calculator, which calls upon the parameters class to create the Esther input file.
