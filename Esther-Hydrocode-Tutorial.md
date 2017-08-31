@@ -107,3 +107,12 @@ The `EstherExperimentConstruction.py` then calls the `EstherPhotonMatterInteract
         experiment = EstherExperimentConstruction(parameters=parameters,
                                                   esther_sims_path=self._simdir,
                                                   sim_name=simName)
+
+This creates a folder /Fe-Example/ in the root directory that user selected to store input files. The input files are saved in /Fe-Example/1/.
+
+### New iteration with same parameters
+        experiment = EstherExperimentConstruction(parameters=parameters,
+                                                  esther_sims_path=self._simdir,
+                                                  sim_name=simName)
+
+With the folder /Fe-Example/ already existing in the root directory, the new input files are saved in /Fe-Example/2/.
