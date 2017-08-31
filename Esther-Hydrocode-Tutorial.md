@@ -51,3 +51,18 @@ The materials currently available are listed below with their long name; the lon
 * Water
 
 *2 sesame EOS tables exist for iron.
+
+### List of parameters with {choose one option} 
+    number_of_layers={2,3}
+    ablator={“CH”,”Diamond”,”Kapton”,”Aluminium”}
+    ablator_thickness={20,50}
+    sample=”Iron”{Choose from list above}
+    sample_thickness={4,25}
+    window={None,”LiF”,”Quartz”}
+    window_thickness={50,500}
+    laser_wavelength={1064,527}
+    laser_pulse={“Flat”,”Ramp”}
+    laser_pulse_duration={4,20}
+    laser_intensity={0.1,10}
+    run_time={5,20}
+    delta_time={0.01,0.05}
