@@ -133,3 +133,8 @@ With the folder /Fe-Example/3/ will contain the input files with the sample thic
 From the Esther GUI, the input file can be loaded and the simulation launched. The input files must be stored in Esther's local storage folder /ESTHER/ESTHER_entrees/
 
 Output files will be saved to /ESTHER/ESTHER_sorties/
+
+## Convert output txt files to opmd.h5 format
+
+## Data visualization
+
