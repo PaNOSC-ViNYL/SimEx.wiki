@@ -73,4 +73,9 @@ Parameters are set using the `EstherPhotonMatterInteractorParameters.py` class
 
 ## Create a new experiment
 An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
+
     simName = "Fe-example"
+    experiment = EstherExperimentConstruction(parameters=parameters,
+        esther_sims_path=self._simdir,sim_name=simName)
+
+The `self._simdir` must be set at the start and should contain the root folder for simulation storage.
