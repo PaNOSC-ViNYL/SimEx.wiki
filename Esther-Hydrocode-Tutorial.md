@@ -5,6 +5,7 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 ## Table of contents
 1.	Introduction
 2.	Parameters
+3.      How to create a new experiment
 
 
 ## Introduction
@@ -71,7 +72,7 @@ Parameters are set using the `EstherPhotonMatterInteractorParameters.py` class
         delta_time={0.01,0.05}
     )
 
-## Create a new experiment
+## How to create a new experiment
 An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
 
     simName = "Fe-example"
@@ -79,3 +80,5 @@ An experiment constructor class `EstherExperimentConstruction.py` exists to stor
         esther_sims_path=self._simdir,sim_name=simName)
 
 The `self._simdir` must be set at the start and should contain the root folder for simulation storage.
+
+The `EstherExperimentConstruction.py` then calls the `EstherPhotonMatterInteractor.py` class, which serializes and saves all the relevant input files.
