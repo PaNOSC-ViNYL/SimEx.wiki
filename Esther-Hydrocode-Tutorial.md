@@ -3,9 +3,9 @@
 User tutorial / information for the hydrocode simulations package of Simex, currently utilising the Esther 1-D hydrocode program (that can be obtained upon request).
 
 ## Table of contents
-1.	Introduction
-2.	Parameters
-3.      How to create a new experiment
+1. Introduction
+2. Parameters
+3. How to create a new experiment
 
 
 ## Introduction
