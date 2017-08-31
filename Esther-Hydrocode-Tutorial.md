@@ -6,7 +6,7 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 1. Introduction
 2. Parameters
 3. How to create a new experiment
-
+4. Example
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
@@ -82,3 +82,28 @@ An experiment constructor class `EstherExperimentConstruction.py` exists to stor
 The `self._simdir` must be set at the start and should contain the root folder for simulation storage.
 
 The `EstherExperimentConstruction.py` then calls the `EstherPhotonMatterInteractor.py` class, which serializes and saves all the relevant input files.
+
+## Example
+
+        # Create parameters.
+        parameters = EstherPhotonMatterInteractorParameters(
+                                        number_of_layers=2,
+                                         ablator="CH",
+                                         ablator_thickness=50.0,
+                                         sample="Iron",
+                                         sample_thickness=5.0,
+                                         window=None,
+                                         window_thickness=0.0,
+                                         laser_wavelength=1064.0,
+                                         laser_pulse='flat',
+                                         laser_pulse_duration=6.0,
+                                         laser_intensity=0.33,
+                                         run_time=12.0,
+                                         delta_time=0.05
+                                         )
+
+        # Create experiment.
+        simName = "Fe-example"
+        experiment = EstherExperimentConstruction(parameters=parameters,
+                                                  esther_sims_path=self._simdir,
+                                                  sim_name=simName)
