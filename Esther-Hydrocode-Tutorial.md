@@ -116,3 +116,14 @@ This creates a folder /Fe-Example/ in the root directory that user selected to s
                                                   sim_name=simName)
 
 With the folder /Fe-Example/ already existing in the root directory, the new input files are saved in /Fe-Example/2/.
+
+### New iteration with a parameter change
+        # Change the sample thickness to 4.0
+        new_parameters = EstherPhotonMatterInteractorParameters(sample_thickness=4.0,
+                read_from_file="/Users/richardbriggs/OneDrive/Data/Hydrocode/tmp/HPLF-Fe/2/")
+        
+        experiment = EstherExperimentConstruction(parameters=new_parameters,
+                                                  esther_sims_path=self._simdir,
+                                                  sim_name=simName)
+
+With the folder /Fe-Example/3/ will contain the input files with the sample thickness now adjusted to 4.0 microns.
