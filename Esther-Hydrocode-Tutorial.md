@@ -7,6 +7,7 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 2. Parameters
 3. How to create a new experiment
 4. Example - Plastic ablator with Fe foil
+5. Run Esther
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
@@ -127,3 +128,8 @@ With the folder /Fe-Example/ already existing in the root directory, the new inp
                                                   sim_name=simName)
 
 With the folder /Fe-Example/3/ will contain the input files with the sample thickness now adjusted to 4.0 microns.
+
+## Run Esther
+From the Esther GUI, the input file can be loaded and the simulation launched. The input files must be stored in Esther's local storage folder /ESTHER/ESTHER_entrees/
+
+Output files will be saved to /ESTHER/ESTHER_sorties/
