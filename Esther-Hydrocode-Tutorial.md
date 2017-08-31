@@ -52,9 +52,9 @@ The materials currently available are listed below with their long name; the lon
 
 *2 sesame EOS tables exist for iron.
 
-Parameters are set using the `EstherPhotonMatterInteractorParameters` class
+Parameters are set using the `EstherPhotonMatterInteractorParameters.py` class
 
-### List of parameters with {choose one option} 
+### Set parameters with {choose one option within range} 
     parameters = EstherPhotonMatterInteractorParameters(
         number_of_layers={2,3}
         ablator={“CH”,”Diamond”,”Kapton”,”Aluminium”}
@@ -71,3 +71,6 @@ Parameters are set using the `EstherPhotonMatterInteractorParameters` class
         delta_time={0.01,0.05}
     )
 
+## Create a new experiment
+An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
+    simName = "Fe-example"
