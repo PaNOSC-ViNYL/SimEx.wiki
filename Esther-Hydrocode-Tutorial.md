@@ -6,7 +6,7 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 1. Introduction
 2. Parameters
 3. How to create a new experiment
-4. Example
+4. Example - Plastic ablator with Fe foil
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
