@@ -135,6 +135,16 @@ From the Esther GUI, the input file can be loaded and the simulation launched. T
 Output files will be saved to /ESTHER/ESTHER_sorties/
 
 ## Convert output txt files to opmd.h5 format
+The `hydro_txt_to_opmd.py` function converts the following .txt files, that are saved in /ESTHER/ESTHER_sorties/SimName/stock_t_m/ folder, to a single h5 format file.
+
+* densite_massique.txt
+* position_externe_relative.txt
+* pression_hydrostatique.txt
+* temperature_du_milieu.txt
+* vitesse_moyenne.txt
+
+The function simply takes the directory where the 5 files are stored.
+
+    convertTxtToOPMD(esther_dirname="/root/to/ESTHER_sorties/SimName/stock_t_m/")
 
 ## Data visualization
-
