@@ -2,6 +2,8 @@
 ## Overview
 User tutorial / information for the hydrocode simulations package of Simex, currently utilising the Esther 1-D hydrocode program (that can be obtained upon request).
 
+Input data and output data can be found at https://doi.org/10.5281/zenodo.883106
+
 ## Table of contents
 1. Introduction
 2. Parameters
