@@ -265,7 +265,7 @@ To create an animation of all selected patterns::
 
 The flag -R triggers generation of a radial intensity profile using azimuthal integration (with pyFAI). This can easily be used to synthesize a SAXS signal by combining summation and azimuthal integration::
 
-    $> diffr_diagnostics.py -P -R -o "numpy.sum" ./diffr/<filename>.h5
+    $> diffr_diagnostics.py -P -R -l -o "numpy.sum" ./diffr/<filename>.h5
 
 which results in a plot similar to this:
 .. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffr_radial_projection.png
