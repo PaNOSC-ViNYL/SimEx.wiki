@@ -30,9 +30,9 @@ Table of Content
 
 `Diffraction`_
 
-`Orientation using Expand-Maximize-Compress (EMC)`_
+.. `Orientation using Expand-Maximize-Compress (EMC)`_
 
-`Phasing using Difference-Map (DM)`_
+.. `Phasing using Difference-Map (DM)`_
 
 Preparation
 ```````````
