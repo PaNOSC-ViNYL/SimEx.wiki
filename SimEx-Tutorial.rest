@@ -277,12 +277,12 @@ which results in a plot similar to this:
 
 
 
-Orientation using Expand-Maximize-Compress (EMC)
-''''''''''''''''''''''''''''''''''''''''''''''''
+.. Orientation using Expand-Maximize-Compress (EMC)
+.. ''''''''''''''''''''''''''''''''''''''''''''''''
+.. 
+.. In preparation
 
-In preparation
+.. Phasing using Difference-Map (DM)
+.. '''''''''''''''''''''''''''''''''
 
-Phasing using Difference-Map (DM)
-'''''''''''''''''''''''''''''''''
-
-In preparation
+.. In preparation
