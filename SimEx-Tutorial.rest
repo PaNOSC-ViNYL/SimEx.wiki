@@ -268,6 +268,7 @@ The flag -R triggers generation of a radial intensity profile using azimuthal in
     $> diffr_diagnostics.py -P -R -l -o "numpy.sum" ./diffr/<filename>.h5
 
 which results in a plot similar to this:
+
 .. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffr_radial_projection.png
    :width: 50%
    :alt: Azimuthal integral over summed diffraction patterns.
