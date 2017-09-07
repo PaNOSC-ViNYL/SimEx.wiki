@@ -3,7 +3,7 @@
 Single particle imaging example workflow
 ________________________________________
 
-This entry level tutorial demonstrates the usage of simex_platform by showing how to simulate a single-particle imaging experiment at the SPB-SFX instrument of the European XFEL. It is based on the **develop** branch of this project.
+This entry level tutorial demonstrates the usage of simex_platform by showing how to simulate a single-particle imaging experiment at the SPB-SFX instrument of the European XFEL. It is based on version 0.3.0 of simex_platform.
 
 In this tutorial, you will learn how to
 
@@ -60,7 +60,7 @@ Preparing the source input
 In this tutorial, we will propagate one x-ray pulses of approximately 3 fs duration and a photon energy of 4.96 keV.
 We begin the simulation with the x-ray pulse at the exit of the undulator section. Pulse data files for a wide range of pulse properties (electron bunch charge, which determines the pulse duration, accelerator energy and photon energy, as well as the active undulator length, i.e. the saturation level of the emitted radiation) are provided through the XFEL pulse database |pulse_link|. To query a pulse file from the database, fill in the form like this:
 
-[[https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/xpd.png]]
+[[https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/xpd.png]]
 
 Provide your email address and click "Submit request". A pop-up window will open displaying a request ID and an url. This url will point to a website where the status of the request can be checked. At the same website a zip file with the data can be downloaded once the job is done. Download and extract this zip file to a place of your liking.
 
@@ -84,7 +84,7 @@ Propagation of x-ray pulses through the SPB-SFX beamline will be performed by me
 A documented python script_ demonstrates the wavefront propagation:
 It loads a WPG beamline from the beamline collection in folder *./lib/python2.7/prop* of your simex_platform installation. The variable :code:`input_files_path` needs to be adjusted before executing the script. It should contain a path pointing at the source files you downloaded in the previous section (see `Preparing the source input`_). It can be either a file or a directory. In the latter case, all valid source files in the directory will be processed. 
 
-.. _script: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/propagation.py 
+.. _script: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/propagation.py 
 
 The :code:`XFELPhotonPropagator` class requires two input parameters, a parameters object of type :code:`SimEx.Parameters.WavePropagatorParameters.WavePropagatorParameters` (WavePropagatorParameters_), and the :code:`input_path`. After construction, the input files are read in using the method :code:`_readH5` and the calculation is executed by calling the :code:`backengine` (`backengine`_) method.
 
@@ -129,23 +129,23 @@ will produce the same figures for the source. Comparison of source and propagate
 some information about the reliability of the propagation. E.g. a drastic loss in power would indicate that the area over which the wavefront was calculated, is too small or that the wavefront is insufficiently sampled.
 The resulting graphs should look similar to these:
 
-.. _prop_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/python/ScriptCollection/DataAnalysis/propagation/prop_diagnostics.py
+.. _prop_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/python/ScriptCollection/DataAnalysis/propagation/prop_diagnostics.py
 
 FEL power (averaged over x,y coordinates) as function of time, source (left) vs. focus (right):
 
-.. figure:: https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/s2e_example/resources/power_vs_time.png
+.. figure:: https://github.com/eucall-software/simex_platform/blob/master/Sources/doc/source/Tutorial/s2e_example/resources/power_vs_time.png
 
 FEL on-axis power density as function of time, source (left) vs. focus (right):
 
-.. figure:: https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/s2e_example/resources/powerdensity_vs_time.png
+.. figure:: https://github.com/eucall-software/simex_platform/blob/master/Sources/doc/source/Tutorial/s2e_example/resources/powerdensity_vs_time.png
 
 Intensity distribution, source (left) vs. focus (right):
 
-.. figure:: https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/s2e_example/resources/intensity_x-y.png
+.. figure:: https://github.com/eucall-software/simex_platform/blob/master/Sources/doc/source/Tutorial/s2e_example/resources/intensity_x-y.png
 
 Intensity distribution in reciprocal space, source (left) vs. focus (right):
 
-.. figure:: https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/s2e_example/resources/intensity_qx-qy.png
+.. figure:: https://github.com/eucall-software/simex_platform/blob/master/Sources/doc/source/Tutorial/s2e_example/resources/intensity_qx-qy.png
 
 Confirm that the pulse duration is approximately 9 fs (full width at half maximum, FWHM),
 that the focus has a FWHM of approximately 100 nm and as well as that the reciprocal intensity distribution is smooth
@@ -164,7 +164,7 @@ and simex_platform only provides a demo version of the code. The corresponding C
 
 To simulate the photon-matter interaction the script pmi.py_ can be used. It shows how to use the :code:`XMDYNDemoPhotonMatterInteractor` to produce photon-matter trajectories which will then be used to calculate the diffraction.
 
-.. _pmi.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/pmi.py
+.. _pmi.py: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/pmi.py
 
 .. _XMDYNDemoPhotonMatterInteractor: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.XMDYNDemoPhotonMatterInteractor.XMDYNDemoPhotonMatterInteractor
 
@@ -182,7 +182,7 @@ The script `pmi_diagnostics.py`_ plots the average number of bound electrons per
 
     $> pmi_diagnostics.py
 
-.. _pmi_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
+.. _pmi_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/python/ScriptCollection/DataAnalysis/pmi/pmi_diagnostics.py
 
 Alternatively, ipython can be used:
 
@@ -219,15 +219,15 @@ shorter.
 
 We use :code:`SimEx.Calculators.SingFELPhotonDiffractor.SingFELPhotonDiffractor` (see API: `SingFELPhotonDiffractor`_). The script demonstrating it\'s usage can be copied from diffraction.py_.
 
-.. _diffraction.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffraction.py
+.. _diffraction.py: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/diffraction.py
 
 .. _SingFELPhotonDiffractor: https://eucall-software.github.io/simex_platform/#SimEx.Calculators.SingFELPhotonDiffractor.SingFELPhotonDiffractor
 
 The parameter files that describe the beam can be copied from `s2e.beam`_ and `s2e.geom`_. Please copy them to your local folder.
 
-.. _s2e.beam: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/s2e.beam
+.. _s2e.beam: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/s2e.beam
 
-.. _s2e.geom: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/s2e.geom
+.. _s2e.geom: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/s2e.geom
 
 Analyzing the results
 '''''''''''''''''''''
@@ -236,7 +236,7 @@ Run the script `diffr_diagnostics.py`_ to generate
 statistical information about the number of scattered photons and a histogram. Envoke the script without any
 arguments to get obtain usage instructions.
 
-.. _diffr_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/python/ScriptCollection/DataAnalysis/scattering/diffr_diagnostics.py
+.. _diffr_diagnostics.py: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/python/ScriptCollection/DataAnalysis/scattering/diffr_diagnostics.py
 
 For example::
 
@@ -254,7 +254,7 @@ To see a histogram over the number of photons per pattern::
 
     $> diffr_diagnostics.py -S "range(1,11)" -P  ./diffr/<filename>.h5
 
-.. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffr_histogram_9fs.png
+.. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/diffr_histogram_9fs.png
    :width: 50%
    :alt: Histogram over number of registered photons per diffraction pattern.
    :align: center
@@ -269,7 +269,7 @@ The flag -R triggers generation of a radial intensity profile using azimuthal in
 
 which results in a plot similar to this:
 
-.. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/s2e_example/resources/diffr_radial_projection.png
+.. figure:: https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/diffr_radial_projection.png
    :width: 50%
    :alt: Azimuthal integral over summed diffraction patterns.
    :align: center
