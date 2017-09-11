@@ -2,3 +2,5 @@
 
 
 Please select a tutorial from the list of contents on your right.
+
+The reference manual for simex_platform is here: [https://www.github.io/simex_platform](https://www.github.io/simex_platform).
