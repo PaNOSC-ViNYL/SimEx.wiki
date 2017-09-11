@@ -151,10 +151,8 @@ The function simply takes the directory where the 5 files are stored.
 
 ## Data visualization
 
-# GUI translations
+# Translations of frequently encountered French messages in the  Esther GUI
 
-
-***
 ## Edition du cas
 `Affichage fichier log` - Display  log file -
 _Recommended that this box should remained checked_
@@ -167,7 +165,3 @@ _Recommended that this box should remained checked_
 ## Fichier Log
 `Mise a jour du fichier log en cours de calcul` - Update the log file during calculation.
 
-
-***
-# Translations of frequently encountered French messages from Esther
-## Affichage des cas
