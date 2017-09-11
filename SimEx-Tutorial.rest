@@ -56,9 +56,14 @@ Before starting this tutorial make sure that the simex_platform is properly inst
 
 Preparing the source input
 ``````````````````````````
+For this tutorial, please use the following FEL source input file: 
 
-In this tutorial, we will propagate one x-ray pulses of approximately 3 fs duration and a photon energy of 4.96 keV.
-We begin the simulation with the x-ray pulse at the exit of the undulator section. Pulse data files for a wide range of pulse properties (electron bunch charge, which determines the pulse duration, accelerator energy and photon energy, as well as the active undulator length, i.e. the saturation level of the emitted radiation) are provided through the XFEL pulse database |pulse_link|. To query a pulse file from the database, fill in the form like this:
+.. image:: https://zenodo.org/badge/DOI/10.5281/zenodo.888853.svg
+   :target: https://doi.org/10.5281/zenodo.888853
+
+In case you want to create your own FEL source input file, here are some instructions how to use the XFEL Pulses Database. Be aware that the propagation module might not work as described in the tutorial because the propagation parameters are finetuned to work with the provided source file.
+
+Pulse data files for a wide range of pulse properties (electron bunch charge, which determines the pulse duration, accelerator energy and photon energy, as well as the active undulator length, i.e. the saturation level of the emitted radiation) are provided through the XFEL pulse database |pulse_link|. To query a pulse file from the database, fill in the form like this:
 
 [[https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/s2e_example/resources/xpd.png]]
 
