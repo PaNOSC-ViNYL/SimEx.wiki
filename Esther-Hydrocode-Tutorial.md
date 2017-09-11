@@ -5,11 +5,11 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 Input data and output data can be found at https://doi.org/10.5281/zenodo.883106
 
 ## Table of contents
-1. Introduction
-2. Parameters
-3. How to create a new experiment
-4. Example - Plastic ablator with Fe foil
-5. Run Esther
+1. [Introduction](#introduction)
+2. [Parameters](#parameters)
+3. [How to create a new experiment](#how-to-create-a-new-experiment)
+4. [Example - Plastic ablator with Fe foil](#example)
+5. [Run Esther](#run-esther)
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
