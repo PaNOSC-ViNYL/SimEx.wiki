@@ -78,6 +78,7 @@ Finally, we want to reformat the pattern_sim output to make the results readable
     error = diffractor.saveH5() # Creates a new file "xstal_diffr.ht" in the CWD and links in the datasets from "xstal_diffr/*.h5
 
 Now, we can visualize the diffraction pattern using the diffr_diagnostics CLI:
+
     $> diffr_diagnostics.py -P -p1 -z True xstal_diffr.h5
 
 which should produce a figure similar to this one:
