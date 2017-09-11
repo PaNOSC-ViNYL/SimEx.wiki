@@ -82,7 +82,7 @@ Now, we can visualize the diffraction pattern using the diffr_diagnostics CLI:
 
 which should produce a figure similar to this one:
 
-![](https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/xstal_diffr/resources/xstal_diffr_demo.png)
+![](https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/xstal_diffr/xstal_diffr_demo.png)
 
 
 
