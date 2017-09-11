@@ -150,3 +150,24 @@ The function simply takes the directory where the 5 files are stored.
     convertTxtToOPMD(esther_dirname="/root/to/ESTHER_sorties/SimName/stock_t_m/")
 
 ## Data visualization
+
+# GUI translations
+
+
+***
+## Edition du cas
+`Affichage fichier log` - Display  log file -
+_Recommended that this box should remained checked_
+
+***
+## Fichiers Associes
+
+
+***
+## Fichier Log
+`Mise a jour du fichier log en cours de calcul` - Update the log file during calculation.
+
+
+***
+# Translations of frequently encountered French messages from Esther
+## Affichage des cas
