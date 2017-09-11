@@ -85,7 +85,7 @@ which should produce a figure similar to this one:
 ![](https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/xstal_diffr/xstal_diffr_demo.png)
 
 
-The entire script can be found [here](https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/xstal_diffr/xstal_diffr_demo.py)
+Finally, for the impatient, here's the link to the entire [script](https://github.com/eucall-software/simex_platform/blob/develop/Sources/doc/source/Tutorial/xstal_diffr/xstal_diffr.py) .
  
 
 
