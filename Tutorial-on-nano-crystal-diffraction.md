@@ -80,6 +80,8 @@ Finally, we want to reformat the pattern_sim output to make the results readable
 Now, we can visualize the diffraction pattern using the diffr_diagnostics CLI:
     $> diffr_diagnostics.py -P -p1 -z True xstal_diffr.h5
 
+which should produce a figure similar to this one:
+
 ![](https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Sources/doc/source/Tutorial/xstal_diffr/resources/xstal_diffr_demo.png)
 
 
