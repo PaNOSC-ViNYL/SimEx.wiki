@@ -2,7 +2,7 @@ CrystFELPhotonDiffractor example
 ________________________________
 
 Introduction
-------------
+============
 In this example, we demonstrate how to use the [CrystFELPhotonDiffractor](https://eucall-software.github.io/simex_platform/#SimEx.Calculators.CrystFELPhotonDiffractor) and related classes to setup, execute, and diagnose
 simulation of XFEL photons diffracting from a nano-crystalline sample using the [CrystFEL.pattern_sim](https://www.desy.de/~twhite/crystfel) backengine.
 
@@ -10,8 +10,7 @@ Setup
 -----
 To setup the simulation, we need to specify the photon beam and the sample.
 
-Photon beam
-===========
+### Photon Beam
 The photon beam can be parametrized using the [PhotonBeamParameters](https://eucall-software.github.io/simex_platform/#SimEx.Parameters/PhotonBeamParameters) object or by giving a wavefront file as input_path parameter to the CrystFELPhotonDiffractor. In this example, we will first discuss the beam parametrization, as it allows much faster
 simulations, and explain howto use a wavefront file, afterwards.
 
@@ -41,6 +40,9 @@ This would extract all parameters needed to setup the PhotonBeamParameters insta
 
 which would create a tophat spectrum with the relative bandwidth extracted from the wavefront file.
 
+
+### Diffraction Parameters
+
 Next, we setup the parameters for the diffraction calculation using the [CrystFELPhotonDiffractorParameters](https://eucall-software.github.io/simex_platform/#SimEx.Calculators.CrystFELPhotonDiffractorParameters) object:
 
     parameters = CrystFELPhotonDiffractorParameters(
@@ -56,6 +58,10 @@ Next, we setup the parameters for the diffraction calculation using the [CrystFE
         beam_parameters=beam,                 # Beam parameters object from above
         geometry='simple.geom',               # External file that contains the detector geometry in CrystFEL notation.
         )
+
+The geometry file can be copied from [this link](https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Tests/python/unittest/TestFiles/sample.geom). It originates from the CrystFEL share directory.
+
+### Diffractor setup and execution
 
 We're now in good shape to create the CrystFELPhotonDiffractor itself using the canonical syntax common to all Calculators:
 
