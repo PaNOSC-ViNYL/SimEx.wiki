@@ -150,6 +150,9 @@ The function simply takes the directory where the 5 files are stored.
     convertTxtToOPMD(esther_dirname="/root/to/ESTHER_sorties/SimName/stock_t_m/")
 
 ## Data visualization
+Achieved with the `RadHydroAnalysis.py` script
+    radHydroAnalysis(filename)
+where filename is the output.opmd.h5 filename in the simulation directory.
 
 # Translations of frequently encountered French messages in the  Esther GUI
 
@@ -164,4 +167,3 @@ _Recommended that this box should remained checked_
 ***
 ## Fichier Log
 `Mise a jour du fichier log en cours de calcul` - Update the log file during calculation.
-
