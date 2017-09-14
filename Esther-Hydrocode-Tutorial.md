@@ -154,7 +154,7 @@ Achieved with the `RadHydroAnalysis.py` script
     radHydroAnalysis(filename)
 where filename is the output.opmd.h5 filename in the simulation directory.
 
-[[https://raw.githubusercontent.com/eucall-software/simex_platform/master/Sources/doc/source/Tutorial/radhydroPlot.png]]
+[[https://raw.githubusercontent.com/eucall-software/simex_platform/hydro/Sources/doc/source/Tutorial/radhydroPlot.png]]
 
 # Translations of frequently encountered French messages in the  Esther GUI
 
