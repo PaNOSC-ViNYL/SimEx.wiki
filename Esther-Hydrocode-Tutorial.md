@@ -10,7 +10,7 @@ Input data and output data can be found at https://doi.org/10.5281/zenodo.883106
 3. [How to create a new experiment](#how-to-create-a-new-experiment)
 4. [Example - Plastic ablator with Fe foil](#example)
 5. [Run Esther](#run-esther)
-6. [Utilities] (#utilities)
+6. [Utilities](#utilities)
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
