@@ -163,11 +163,12 @@ where filename is the output.opmd.h5 filename in the simulation directory.
     from SimEx.Utilities.IntensityCalc import calculateLaserIntensity
     calculateLaserIntensity()
 
-Creates dialogues for entering the Energy, laser spot diameter, and laser pulse length to obtain the laser intensity in TW/cm**2
-Energy (J) : 15
-Spot size (diameter in um) : 300
-Pulse length (ns) : 6
-Intensity =  3.53677651315 TW/cm**2
+Creates dialogues for entering the Energy, laser spot diameter, and laser pulse length to obtain the laser intensity in TW/cm^2
+
+    Energy (J) : 15
+    Spot size (diameter in um) : 300
+    Pulse length (ns) : 6
+    Intensity =  3.53677651315 TW/cm^2
 
 
 # Translations of frequently encountered French messages in the  Esther GUI
