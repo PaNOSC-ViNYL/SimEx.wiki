@@ -10,6 +10,7 @@ Input data and output data can be found at https://doi.org/10.5281/zenodo.883106
 3. [How to create a new experiment](#how-to-create-a-new-experiment)
 4. [Example - Plastic ablator with Fe foil](#example)
 5. [Run Esther](#run-esther)
+6. [Utilities] (#utilities)
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
@@ -155,6 +156,19 @@ Achieved with the `RadHydroAnalysis.py` script
 where filename is the output.opmd.h5 filename in the simulation directory.
 
 [[https://raw.githubusercontent.com/eucall-software/simex_platform/hydro/Sources/doc/source/Tutorial/radhydroPlot.png]]
+
+
+## Utilities
+    import SimEx    
+    from SimEx.Utilities.IntensityCalc import calculateLaserIntensity
+    calculateLaserIntensity()
+
+Creates dialogues for entering the Energy, laser spot diameter, and laser pulse length to obtain the laser intensity in TW/cm**2
+Energy (J) : 15
+Spot size (diameter in um) : 300
+Pulse length (ns) : 6
+Intensity =  3.53677651315 TW/cm**2
+
 
 # Translations of frequently encountered French messages in the  Esther GUI
 
