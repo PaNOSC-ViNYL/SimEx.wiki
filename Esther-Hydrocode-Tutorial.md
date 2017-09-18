@@ -159,6 +159,7 @@ where filename is the output.opmd.h5 filename in the simulation directory.
 
 
 ## Utilities
+### How to calculate the laser intensity for any laser energy and focal spot size.
     import SimEx    
     from SimEx.Utilities.IntensityCalc import calculateLaserIntensity
     calculateLaserIntensity()
