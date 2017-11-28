@@ -69,6 +69,8 @@ Laser pulse options are:
 * "quasiflat"
 * "ramp"
 
+[[https://raw.githubusercontent.com/eucall-software/simex_platform/hydro/Sources/doc/source/Tutorial/pulses.png]]
+
 ### Set parameters:
     In[3]: esther_parameters = EstherPhotonMatterInteractorParameters(
                                          number_of_layers=4,
