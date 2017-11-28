@@ -97,7 +97,7 @@ In this example, we utilize all of the 'expert' features of the parameters for i
 ## How to create a new experiment
 An experiment constructor class `EstherExperiment.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
 
-`In[4]: from SimEx.PhotonExperimentSimulation.EstherExperiment import EstherExperiment`
+    In[4]: from SimEx.PhotonExperimentSimulation.EstherExperiment import EstherExperiment
 
 `In[5]: simName = "Fe-example"`
 
