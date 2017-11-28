@@ -26,9 +26,9 @@ The Esther hydrocode SIMEX package consists of the following python scripts:
 
 1st, import modules relevant for creating parameters
 
-`In[1]: import SimEx`
+    In[1]: import SimEx
 
-`In[2]: from SimEx.Parameters.EstherPhotonMatterInteractorParameters import EstherPhotonMatterInteractorParameters`
+    In[2]: from SimEx.Parameters.EstherPhotonMatterInteractorParameters import EstherPhotonMatterInteractorParameters
 
 
 ## Parameters
@@ -99,7 +99,7 @@ An experiment constructor class `EstherExperiment.py` exists to store parameters
 
     In[4]: from SimEx.PhotonExperimentSimulation.EstherExperiment import EstherExperiment
 
-`In[5]: simName = "Fe-example"`
+    In[5]: simName = "Fe-example"
 
     In[6]: experiment = EstherExperimentConstruction(parameters=parameters,
         esther_sims_path=self._simdir,sim_name=simName)
