@@ -64,6 +64,11 @@ The current version allows the creation of a complex target configuration with u
 
 *2 sesame EOS tables exist for iron.
 
+Laser pulse options are:
+* "flat"
+* "quasiflat"
+* "ramp"
+
 ### Set parameters:
     In[3]: esther_parameters = EstherPhotonMatterInteractorParameters(
                                          number_of_layers=4,
