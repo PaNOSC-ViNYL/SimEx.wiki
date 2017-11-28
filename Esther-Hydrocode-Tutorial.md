@@ -83,6 +83,7 @@ The current version allows the creation of a complex target configuration with u
                                          delta_time=0.05,
                                          sample_eos_type="sesame"
                                                          )
+In this example, we utilize all of the 'expert' features of the parameters for illustration. To simplify to a 2 layer target (ablator + sample), set layer1, layer2 and Window parameters to None. Make sure to change number_of_layers to 2 (ValueError alerts will be raised if you trying using incorrect combination of layers).
 
 ## How to create a new experiment
 An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
