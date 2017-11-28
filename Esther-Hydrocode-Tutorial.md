@@ -16,7 +16,7 @@ _Tutorial assumes the use of an interactive iPython notebook, though writing a s
 
 ## Introduction
 The Esther hydrocode SIMEX package consists of the following python scripts:
-* Calculators/EstherExperimentConstruction.py
+* PhotonExperimentSimulation/EstherExperiment.py
 * Calculators/EstherPhotonMatterInteractor.py
 * Parameters/EstherPhotonMatterInteractorParameters.py
 * Utilities/RadHydroAnalysis.py
@@ -95,17 +95,20 @@ Laser pulse options are:
 In this example, we utilize all of the 'expert' features of the parameters for illustration. To simplify to a 2 layer target (ablator + sample), set layer1, layer2 and Window parameters to None. Make sure to change number_of_layers to 2 (ValueError alerts will be raised if you trying using incorrect combination of layers).
 
 ## How to create a new experiment
-An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
+An experiment constructor class `EstherExperiment.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
 
-    simName = "Fe-example"
-    experiment = EstherExperimentConstruction(parameters=parameters,
+`In[4]: from SimEx.PhotonExperimentSimulation.EstherExperiment import EstherExperiment`
+
+`In[5]: simName = "Fe-example"`
+
+    In[6]: experiment = EstherExperimentConstruction(parameters=parameters,
         esther_sims_path=self._simdir,sim_name=simName)
 
 The `self._simdir` must be set at the start and should contain the root folder for simulation storage.
 
-The `EstherExperimentConstruction.py` then calls the `EstherPhotonMatterInteractor.py` class, which serializes and saves all the relevant input files.
+The `EstherExperiment.py` then calls the `EstherPhotonMatterInteractor.py` class, which serializes and saves all the relevant input files.
 
-## Example
+## Example for Python module
 
         # Create parameters.
         parameters = EstherPhotonMatterInteractorParameters(
