@@ -4,6 +4,8 @@ User tutorial / information for the hydrocode simulations package of Simex, curr
 
 Input data and output data can be found at https://doi.org/10.5281/zenodo.883106
 
+_Tutorial assumes the use of an interactive iPython notebook, though writing a simple python script to call each module would also work._
+
 ## Table of contents
 1. [Introduction](#introduction)
 2. [Parameters](#parameters)
@@ -20,12 +22,15 @@ The Esther hydrocode SIMEX package consists of the following python scripts:
 * Utilities/RadHydroAnalysis.py
 * Utilities/hydro_txt_to_opmd.py
 
+1st, import modules relevant for creating parameters
+
+`In[1]: import SimEx`
+
+`In[2]: from SimEx.Parameters.EstherPhotonMatterInteractorParameters import EstherPhotonMatterInteractorParameters`
 
 
 ## Parameters
-The current version allows the creation of simple target configurations, as described above. The parameters can be set for the first time using the EstherExperimentConstruction.py calculator, which calls upon the parameters class to create the Esther input file.
-
-The materials currently available are listed below with their long name; the long name must be used when setting the material choice (e.g. sample="Iron"). 
+The current version allows the creation of a complex target configuration with up to 5 layers. The materials currently available are listed below with their long name; the long name must be used when setting the material choice (e.g. sample="Iron"). **Material names are currently case sensitive**
 
 * Aluminium
 * Berylium
@@ -57,24 +62,27 @@ The materials currently available are listed below with their long name; the lon
 
 *2 sesame EOS tables exist for iron.
 
-Parameters are set using the `EstherPhotonMatterInteractorParameters.py` class
-
-### Set parameters with {choose one option within range} 
-    parameters = EstherPhotonMatterInteractorParameters(
-        number_of_layers={2,3}
-        ablator={“CH”,”Diamond”,”Kapton”,”Aluminium”}
-        ablator_thickness={20,50}
-        sample=”Iron”{Choose from list above}
-        sample_thickness={4,25}
-        window={None,”LiF”,”Quartz”}
-        window_thickness={50,500}
-        laser_wavelength={1064,527}
-        laser_pulse={“Flat”,”Ramp”}
-        laser_pulse_duration={4,20}
-        laser_intensity={0.1,10}
-        run_time={5,20}
-        delta_time={0.01,0.05}
-    )
+### Set parameters:
+    In[3]: esther_parameters = EstherPhotonMatterInteractorParameters(
+                                         number_of_layers=4,
+                                         ablator="Kapton",
+                                         ablator_thickness=50.0,
+                                         sample="Iron",
+                                         sample_thickness=5.0,
+                                         window="LiF",
+                                         window_thickness=50.0,
+                                         layer1="Copper",
+                                         layer1_thickness=1.0,
+                                         layer2="Copper",
+                                         layer2_thickness=1.0,
+                                         laser_wavelength=1064.0,
+                                         laser_pulse='quasiflat',
+                                         laser_pulse_duration=6.0,
+                                         laser_intensity=0.1,
+                                         run_time=10.0,
+                                         delta_time=0.05,
+                                         sample_eos_type="sesame"
+                                                         )
 
 ## How to create a new experiment
 An experiment constructor class `EstherExperimentConstruction.py` exists to store parameters for reuse in iterations of code. This allows quick changes to certain parameters and each input file is saved to user folder.
