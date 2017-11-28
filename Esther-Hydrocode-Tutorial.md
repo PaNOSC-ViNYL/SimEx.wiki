@@ -22,6 +22,8 @@ The Esther hydrocode SIMEX package consists of the following python scripts:
 * Utilities/RadHydroAnalysis.py
 * Utilities/hydro_txt_to_opmd.py
 
+[[https://raw.githubusercontent.com/eucall-software/simex_platform/hydro/Sources/doc/source/Tutorial/layers.png]]
+
 1st, import modules relevant for creating parameters
 
 `In[1]: import SimEx`
