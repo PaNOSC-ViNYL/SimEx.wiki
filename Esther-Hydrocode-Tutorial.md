@@ -129,7 +129,7 @@ The `EstherExperiment.py` then calls the `EstherPhotonMatterInteractor.py` class
 
         # Create experiment.
         simName = "Fe-example"
-        experiment = EstherExperimentConstruction(parameters=parameters,
+        experiment = EstherExperiment(parameters=parameters,
                                                   esther_sims_path=self._simdir,
                                                   sim_name=simName)
 
