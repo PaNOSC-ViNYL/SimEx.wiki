@@ -44,7 +44,7 @@ Before starting this tutorial make sure that the simex_platform is properly inst
 
 * Load additional modules: mpi/mpich-x86_64 (|mpi_link|) and intel.2015 . At XFEL this can be achieved by executing the following commands::
 
-    $> module load mpi/mpich-x86_64
+    $> module load mpi/openmpi-x86_64
 
     $> module load intel.2015
 
