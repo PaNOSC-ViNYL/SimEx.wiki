@@ -38,6 +38,14 @@ Preparation
 ```````````
 Before starting this tutorial make sure that the simex_platform is properly installed. On a Linux system the following commands have to be executed before working with simex_platform. These define environment variables, their scope is limited to the current terminal session. Alternatively, add these commands to your shell resource file (~/.bashrc for bash):
 
+* Install the requirements.txt from downloaded simex_platform's folder::
+
+    $> pip install -r <path to downloaded simex_platform's folder>/requirements.txt
+
+* To install the requirements in your home directory::
+
+    $> pip install --user <path to downloaded simex_platform folder>/requirements.txt
+
 * Load the local variables from simex_platform into your environment::
 
     $> source <path to simex_platform installation folder>/bin/simex_vars.sh
