@@ -30,7 +30,7 @@ In order to run SimEx simulations in a jupyter-notebook on your desktop pc or la
     $> ssh max-exfl080
 
 ## On the compute node, activate your SimEx environment 
-See [above](#activation).
+See [Activation](#activation).
 
 ## Launch jupyter notebook on dedicated port (pick your port number). 
 
