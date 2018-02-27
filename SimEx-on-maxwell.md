@@ -29,6 +29,19 @@ In order to run SimEx simulations in a jupyter-notebook on your desktop pc or la
     $> salloc -N1 -pexfel -t1-0
     $> ssh max-exfl080
 
-## On the compute node, activate your SimEx environment (see above https://github.com/eucall-software/simex_platform/wiki/_new#activation)
-    
-    $>  
+## On the compute node, activate your SimEx environment 
+See #activation.
+
+## Launch jupyter notebook on dedicated port (pick your port number). 
+
+    $> jupyter-notebook-3.4 --no-browser --port=12345
+
+*Note down the returned notebook URL*. You can now return to the login node. Since you logged into the compute node in a screen session, you can simply press and hold ctrl, press and release a, press and release d. To resume the screen session and go back to the compute node, 
+
+    $> screen -r
+
+## On your desktop or laptop: Setup a ssh tunnel (works from within DESY network, otherwise go through bastion).
+   
+    $> ssh -f -N -L12345:localhost:12345 max-exfl080 (adjust port number and compute node hostname)
+  
+Then launch your favourite web browser and navigate to the notebook URL which you noted down in the previous step.
