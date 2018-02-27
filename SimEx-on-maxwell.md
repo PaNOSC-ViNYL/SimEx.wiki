@@ -14,6 +14,8 @@ Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e
     $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0/raw/811927cf3b75b9c39724e22b8b581a4496488143/simex.modulefile
     $> module load $HOME/simex.modulefile
 
+Besides setting the paths to the simex installation, a couple of other modules are loaded. In particular the module python3/3.4. Henceforth, the command `python` will be linked to `python3.4`, so beware ...
+
 Then check your active SimEx environment with
 
     $> python
