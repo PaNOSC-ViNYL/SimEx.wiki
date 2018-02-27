@@ -3,10 +3,6 @@ SimEx for python3.4 is installed under /data/netapp/s2e/simex. Every maxwell use
 
     >>> from SimEx import *
 
-Make sure you fulfill all python requirements. Check [https://github.com/eucall-software/simex_platform/blob/master/requirements.txt](https://github.com/eucall-software/simex_platform/blob/master/requirements.txt). You can download that file and run pip against it.
-
-    $> pip3.4 install -r requirements.txt --upgrade --user
-
 # Activation
 Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile) e.g. to your $HOME directory and load the module.
 
