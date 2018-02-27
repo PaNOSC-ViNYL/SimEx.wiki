@@ -8,7 +8,11 @@ Make sure you fulfill all python requirements. Check [https://github.com/eucall-
     $> pip3.4 install -r requirements.txt --upgrade --user
 
 # Activation
-Follow these steps:
+Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile) e.g. to your $HOME directory.
+
+    $> cd
+    $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile
+    
 
     $> module load intel/2018
     $> source `which compilervars.sh` intel64
