@@ -8,30 +8,11 @@ Make sure you fulfill all python requirements. Check [https://github.com/eucall-
     $> pip3.4 install -r requirements.txt --upgrade --user
 
 # Activation
-Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile) e.g. to your $HOME directory.
+Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile) e.g. to your $HOME directory and load the module.
 
     $> cd
-    $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile
-    
-
-    $> module load intel/2018
-    $> source `which compilervars.sh` intel64
-    $> module load mpi/openmpi-x86_64
-    $> module load python3/3.4
-    $> module load esther
-    $> source /data/netapp/s2e/simex/bin/simex_vars.sh
-
-The problem (and I have not found a better solution than below) is that the loading of mpi/openmpi... inserts
-some python2.7 paths into $PYTHONPATH. This will cause exceptions when python3 loads mpi4py during a simulation.
-My current workaround is to remove `/usr/lib64/python2.7/site-packages/openmpi` from your $PYTHONPATH "by hand" i.e. run
-
-    $> echo $PYTHONPATH
-
-copy the returned string, remove the `/usr/lib64/python2.7/site-packages/openmpi` from it and issue 
-
-    $> export PYTHONPATH=...
-
-with all *but* the `/usr/lib64/python2.7/site-packages/openmpi` entry.
+    $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0/raw/811927cf3b75b9c39724e22b8b581a4496488143/simex.modulefile
+    $> module load $HOME/simex.modulefile
 
 Then check your active SimEx environment with
 
