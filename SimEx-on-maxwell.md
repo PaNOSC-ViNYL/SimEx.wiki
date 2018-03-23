@@ -7,7 +7,7 @@ SimEx for python3.4 is installed under /data/netapp/s2e/simex. Every maxwell use
 Download the [simex modulefile](https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0#file-simex-modulefile) e.g. to your $HOME directory and load the module.
 
     $> cd
-    $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0/raw/811927cf3b75b9c39724e22b8b581a4496488143/simex.modulefile
+    $> wget https://gist.github.com/CFGrote/1d4b0acbc8ff7d0e545266f6f3838ec0/raw/2257886a80af812d4fba5c35d32abc2e6ce2537f/simex.modulefile
     $> module load $HOME/simex.modulefile
 
 Besides setting the paths to the simex installation, a couple of other modules are loaded. In particular the module python3/3.4. Henceforth, the command `python` will be linked to `python3.4`, so beware ...
