@@ -46,3 +46,57 @@ In order to run SimEx simulations in a jupyter-notebook on your desktop pc or la
     $> ssh -f -N -L12345:localhost:12345 max-exfl080 (adjust port number and compute node hostname)
   
 Then launch your favourite web browser and navigate to the notebook URL which you noted down in the previous step.
+
+
+# Installing the detector simulation stack
+Detector simulations with XCSITPhotonDetector depend on
+* py_detector_interface which depends on
+* xcsit
+* CImg.h
+* geant4
+* xerces-c
+
+Getting all dependencies right can be cumbersome. This works on maxwell:
+
+## Install xerces-c
+* Download from https://www.apache.org/dist/xerces/c/3/sources/xerces-c-3.2.1.tar.bz2
+* Extract
+* cd into extracted dir.
+
+Then
+
+    $> mkdir build
+    $> cd build
+    $> cmake -DCMAKE_INSTALL_PREFIX=/data/netapp/s2e/simex -DCMAKE_BUILD_TYPE=Release
+    $> make -j64
+    $> make install
+
+## Install geant4
+* Download from http://cern.ch/geant4/support/source/geant4.10.04.p01.tar.gz
+* Extract
+* cd into extracted dir.
+
+Then
+
+    $> mkdir build
+    $> cd build
+    $> cmake -DCMAKE_INSTALL_PREFIX=/data/netapp/s2e/simex -DGEANT4_INSTALL_DATA=ON -DGEANT4_USE_GDML=ON -DXERCESC_ROOT_DIR=/data/netapp/s2e/simex ..
+    $> make -j64
+    $> make install
+
+## Install xcsit
+* Clone repo: ssh://git@git.xfel.eu:10022/grotec/xcsit.git
+
+Then
+
+    $> cd xcsit
+    $> git checkout jan-philipp
+
+* Adjust the Geant4_DIR variable in line 21 to match the geant4 version installed in the previous step.
+    
+    $> source xcsit_install.sh
+
+## Finally, build simex with -DCMAKE_XCSITPhotonDetector=ON
+
+
+
