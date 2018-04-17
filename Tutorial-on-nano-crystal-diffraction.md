@@ -54,7 +54,7 @@ Next, we setup the parameters for the diffraction calculation using the [CrystFE
         number_of_background_photons=0,       # Change number to add uniformly distributed background photons.
         suppress_fringes=False,               # Set to True to suppress side maxima between reflection peaks.
         beam_parameters=beam,                 # Beam parameters object from above
-        geometry='simple.geom',               # External file that contains the detector geometry in CrystFEL notation.
+        detector_geometry='simple.geom',      # External file that contains the detector geometry in CrystFEL notation.
         )
 
 The geometry file can be copied from [this link](https://raw.githubusercontent.com/eucall-software/simex_platform/develop/Tests/python/unittest/TestFiles/simple.geom). It originates from the CrystFEL share directory.
