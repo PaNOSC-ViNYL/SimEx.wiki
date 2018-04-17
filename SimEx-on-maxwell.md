@@ -47,6 +47,14 @@ In order to run SimEx simulations in a jupyter-notebook on your desktop pc or la
   
 Then launch your favourite web browser and navigate to the notebook URL which you noted down in the previous step.
 
+## When using e.g. eduroam:
+1. connect to max-display via ssh using an X-session
+2. setup ssh tunnel to the compute node from the max-display server
+```
+   $> ssh -f -N -L12345:localhost:12345 max-exfl080 (adjust port number and compute node hostname)
+```
+3. start firefox on max-display and browse to `localhost:12345`
+
 
 # Installing the detector simulation stack
 Detector simulations with XCSITPhotonDetector depend on
