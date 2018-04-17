@@ -17,16 +17,14 @@ simulations, and explain howto use a wavefront file, afterwards.
 The following snippet shows how to use the PhotonBeamParameters object:
     
     # Import needed Calculators and Parameters
-    from SimEx import CrystFELPhotonDiffractor, CrystFELPhotonDiffractorParameters
-    from SimEx import PhotonBeamParameters
-
+    from SimEx import *
 
     beam = PhotonBeamParameters(
-        photon_energy = 4972.0,                 # photon energy in eV
-        beam_diameter_fwhm=1.3e-7,              # focus diameter in m
-        pulse_energy=0.45e-3,                   # pulse energy in J
+        photon_energy = 4972.0 * electronvolt,  # photon energy in eV
+        beam_diameter_fwhm=1.3e-7 * meter,      # focus diameter in m
+        pulse_energy=0.45e-3 * joule,           # pulse energy in J
         photon_energy_relative_bandwidth=0.003, # relative bandwidth dE/E
-        divergence=0.0,                         # Beam divergence in rad
+        divergence=0.0 * radian,                # Beam divergence in rad
         photon_energy_spectrum_type='tophat',   # Spectrum type. Acceptable values are "tophat", "SASE", and "twocolor")
         )
 
